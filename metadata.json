@@ -1,0 +1,8 @@
+{
+  "name": "StratAI-Mastery",
+  "description": "A gamified, domain-driven professional formation system for n8n automation experts.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
